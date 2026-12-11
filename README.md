@@ -13,10 +13,10 @@ Use Linux, Python 3.10 or 3.11, and a CUDA-enabled PyTorch build matched to your
 python -m pip install -r "$PWD/requirements.txt"
 ~~~
 
-Model weights are pending release. Once they are available, download the archive from GitHub Releases and verify its checksums.
+The v1.0.0 archive contains the evidence reader and the SAGE Sampler. [Download the model weights](https://github.com/xmed-lab/MedSAGE/releases/download/v1.0.0/MedSAGE-weights.zip)
 
 ~~~bash
-gh release download --repo xmed-lab/MedSAGE --pattern 'MedSAGE-weights.zip' --dir "$PWD"
+curl -fL --retry 3 https://github.com/xmed-lab/MedSAGE/releases/download/v1.0.0/MedSAGE-weights.zip -o "$PWD/MedSAGE-weights.zip"
 unzip "$PWD/MedSAGE-weights.zip" -d "$PWD"
 (cd "$PWD/weights" && sha256sum -c SHA256SUMS)
 ~~~
