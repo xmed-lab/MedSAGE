@@ -1,0 +1,9 @@
+torch>=2.6,<3
+torchvision
+transformers>=4.57.1,<5
+peft>=0.17,<0.19
+safetensors>=0.5
+accelerate>=1.9,<2
+decord==0.6.0
+numpy>=1.26,<3
+Pillow
