@@ -1,4 +1,4 @@
-# MedSAGE
+# MedSAGE (AAAI 2027)
 
 **Sampling Evidence Units and Grounding Answers for Long Medical Video Understanding**  
 Bodong Du†, Bowen Liu†, Xinpeng Ding, and Xiaomeng Li. † Equal contribution.
